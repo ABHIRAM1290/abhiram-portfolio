@@ -55,7 +55,6 @@ h2 { font-size: clamp(32px, 4vw, 45px); letter-spacing: -2.4px; line-height: 1.1
 .project-grid { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 14px; padding-top: 22px; }
 .project-card { grid-column: span 2; min-width: 0; padding: 9px; background: linear-gradient(145deg,rgba(18,27,39,.93),rgba(12,18,26,.88)); border: 1px solid var(--line); transition: border-color .2s, transform .2s; }
 .project-card:hover { border-color: rgba(99,212,236,.55); transform: translateY(-3px); }
-.project-card:nth-last-child(-n+2) { grid-column: span 3; }
 .project-art { position: relative; height: 220px; overflow: hidden; isolation: isolate; background: #162538; }
 .project-art:before { position: absolute; content: ""; inset: 0; z-index: -1; opacity: .6; background: repeating-linear-gradient(0deg,transparent 0 31px,rgba(228,239,250,.08) 32px), repeating-linear-gradient(90deg,transparent 0 31px,rgba(228,239,250,.06) 32px); }
 .project-art-image:before { display: none; }
@@ -63,6 +62,13 @@ h2 { font-size: clamp(32px, 4vw, 45px); letter-spacing: -2.4px; line-height: 1.1
 .project-image-fighter { mix-blend-mode: normal; }
 .art-fighter { background: linear-gradient(135deg,#131b29,#283345); }
 .art-imposter,.art-asteroid { background: #080c12; }
+.art-drone { display: grid; place-items: center; background: radial-gradient(ellipse at center,#16344a 0%,#0b1723 52%,#080c12 100%); }
+.drone-radar { position: absolute; width: 150px; height: 150px; border: 1px solid rgba(99,212,236,.28); border-radius: 50%; box-shadow: 0 0 0 28px rgba(99,212,236,.04),0 0 0 56px rgba(99,212,236,.035),inset 0 0 30px rgba(99,212,236,.08); }
+.drone-core { position: relative; width: 76px; height: 22px; border: 1px solid #9aefff; border-radius: 6px 6px 12px 12px; background: linear-gradient(180deg,#4d91a8,#19364b); box-shadow: 0 0 24px rgba(99,212,236,.42); transform: rotate(-12deg); }
+.drone-core:before,.drone-core:after { position: absolute; content: ""; top: -13px; width: 36px; height: 10px; border: 1px solid rgba(154,239,255,.8); border-radius: 50%; }
+.drone-core:before { left: -23px; box-shadow: 86px 0 0 -1px #19364b,86px 0 0 0 rgba(154,239,255,.8); }
+.drone-core:after { left: 19px; top: 7px; width: 8px; height: 8px; border-radius: 50%; background: #b6f5ff; box-shadow: 0 0 12px #63d4ec; }
+.drone-label { position: absolute; bottom: 18px; color: rgba(154,239,255,.7); font: 9px var(--mono); letter-spacing: 2px; }
 .art-rollquest { background: #10152d url("assets/rollquest-moonlit-castle.png") center / cover no-repeat; }
 .project-info { min-height: 114px; }
 .project-action { display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; padding: 0; border: 0; background: none; color: var(--cyan); font-size: 10px; font-weight: 700; transition: color .2s ease; }
